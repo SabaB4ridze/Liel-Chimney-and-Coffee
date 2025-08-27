@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liel Chimney & Coffee</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Supabase CDN Script -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header class="hero" data-animation="header-slide-down">
+        <a href="#start-menu" class="logo-link">
+            <img src="logo.png" alt="Danes Restaurant Logo" class="logo">
+        </a>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="restaurant-title">Liel Chimney & Coffee</h1>
+            <p class="restaurant-tagline">Chimney cakes & Premium Coffee</p>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#start-menu" class="nav-link active" id="start-menu-link">Home</a></li>
+                    <li><a href="#main-menu" class="nav-link" id="main-menu-link">Menu</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="start-menu" class="section">
+            <h2 data-animation="slide-down">Welcome</h2>
+            <p data-animation="slide-left">Experience the art of fine dining at Danes. Our chefs craft every dish with passion, using only the freshest ingredients. Begin your culinary journey with us.</p>
+            
+            <div class="featured-dish-container" data-animation="slide-right">
+                <div class="featured-dish-content">
+                    <h3 class="featured-dish-title" data-animation="slide-up">Chef's Special</h3>
+                    <p class="featured-dish-name" data-animation="slide-up">Signature Ribeye Steak</p>
+                    <p class="featured-dish-description" data-animation="slide-up">
+                        A perfectly grilled, juicy ribeye steak seasoned with our house-special blend of herbs and spices. Served with roasted garlic potatoes.
+                    </p>
+                    <button id="view-menu" class="cta-btn" data-animation="slide-up">View Full Menu</button>
+                </div>
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Signature Ribeye Steak" class="featured-dish-image" data-animation="slide-up">
+            </div>
+        </section>
+
+        <section id="main-menu" class="section">
+            <h2 data-animation="slide-down">Our Menu</h2>
+            <div class="menu-controls">
+                <div class="search-container" data-animation="slide-down">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Search the menu...">
+                </div>
+            </div>
+            <div id="category-filters" class="filter-buttons" data-animation="slide-up">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="chimney">Chimney Cakes</button>
+                <button class="filter-btn" data-category="coffee">Coffee</button>
+            </div>
+            <div id="menu-items" class="menu-grid">
+                <!-- Chimney cakes (Liel-style inspired) -->
+                <div class="menu-item" data-category="chimney">
+                    <img class="menu-item-img" src="https://images.unsplash.com/photo-1604908177225-1d08b1ff5b3a?auto=format&fit=crop&w=800&q=80" alt="Classic Chimney Cake">
+                    <h3 class="menu-item-title">Classic Sugar Chimney</h3>
+                    <p class="menu-item-desc">Traditional cylindrical pastry, rolled in cinnamon-sugar and baked to golden perfection. A staple inspired by Liel-style chimney cakes.</p>
+                    <div class="menu-item-price">$4.50</div>
+                </div>
+
+                <div class="menu-item" data-category="chimney">
+                    <img class="menu-item-img" src="https://images.unsplash.com/photo-1600684371308-3f4b26f3f5c0?auto=format&fit=crop&w=800&q=80" alt="Nutella Chimney Cake">
+                    <h3 class="menu-item-title">Nutella-Filled Chimney</h3>
+                    <p class="menu-item-desc">Soft inside, crunchy outside, filled with rich Nutella and dusted with powdered sugar.</p>
+                    <div class="menu-item-price">$6.00</div>
+                </div>
+
+                <!-- Coffee products -->
+                <div class="menu-item" data-category="coffee">
+                    <img class="menu-item-img" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" alt="Espresso">
+                    <h3 class="menu-item-title">Espresso</h3>
+                    <p class="menu-item-desc">Freshly pulled, intense and aromatic single shot espresso. Perfect solo or as the base for specialty drinks.</p>
+                    <div class="menu-item-price">$2.50</div>
+                </div>
+
+                <div class="menu-item" data-category="coffee">
+                    <img class="menu-item-img" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Cappuccino">
+                    <h3 class="menu-item-title">Cappuccino</h3>
+                    <p class="menu-item-desc">Velvety steamed milk with rich espresso, topped with a light layer of foam.</p>
+                    <div class="menu-item-price">$3.75</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" data-animation="footer-slide-up">
+        <div class="footer-bottom">
+            <span>© 2025 Liel Chimney & Coffee</span>
+            <span class="separator">•</span>
+            <div class="powered-by">
+                <span>Powered by</span>
+                <img src="osg.png" alt="OSG Logo">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load scripts -->
+    <script src="supabase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
